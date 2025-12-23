@@ -1,0 +1,3006 @@
+{
+  "employees": [
+    {
+      "id": "1001",
+      "fullName": "Fabio Greco",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1002",
+      "fullName": "Davide Coppola",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1003",
+      "fullName": "Greta Grasso",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1004",
+      "fullName": "Antonio Romano",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1005",
+      "fullName": "Federica Rinaldi",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1006",
+      "fullName": "Fabio De Santis",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1007",
+      "fullName": "Anna Barone",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1008",
+      "fullName": "Sofia Santoro",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1009",
+      "fullName": "Sofia De Luca",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1010",
+      "fullName": "Lorenzo De Angelis",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1011",
+      "fullName": "Giacomo Testa",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1012",
+      "fullName": "Giulia Ferraro",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1013",
+      "fullName": "Pietro Valentini",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1014",
+      "fullName": "Camilla Fontana",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1015",
+      "fullName": "Antonio Ferri",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1016",
+      "fullName": "Paola Monti",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1017",
+      "fullName": "Greta Caputo",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1018",
+      "fullName": "Simone Rizzi",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1019",
+      "fullName": "Filippo Montanari",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1020",
+      "fullName": "Giuseppe Ferrara",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1021",
+      "fullName": "Ludovica Colombo",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1022",
+      "fullName": "Gaia Gallo",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1023",
+      "fullName": "Riccardo Marini",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1024",
+      "fullName": "Eleonora Sanna",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1025",
+      "fullName": "Claudia Martinelli",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1026",
+      "fullName": "Giorgia Rizzo",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1027",
+      "fullName": "Claudio Mariani",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1028",
+      "fullName": "Emanuele Lombardo",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1029",
+      "fullName": "Simona Esposito",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1030",
+      "fullName": "Alessandro Amato",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1031",
+      "fullName": "Giorgia Gatti",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1032",
+      "fullName": "Matteo Mancini",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1033",
+      "fullName": "Sofia Bernardi",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1034",
+      "fullName": "Valentina Martini",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1035",
+      "fullName": "Alessandro Sala",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1036",
+      "fullName": "Enrico De Santis",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1037",
+      "fullName": "Serena Ferraro",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1038",
+      "fullName": "Pietro Bruno",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1039",
+      "fullName": "Martina Sala",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1040",
+      "fullName": "Roberto Barbieri",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1041",
+      "fullName": "Daniele Ferri",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1042",
+      "fullName": "Alice De Luca",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1043",
+      "fullName": "Riccardo Gatti",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1044",
+      "fullName": "Tommaso Mariani",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1045",
+      "fullName": "Leonardo Ricci",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1046",
+      "fullName": "Valentina Testa",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1047",
+      "fullName": "Edoardo Montanari",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1048",
+      "fullName": "Roberto Montanari",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1049",
+      "fullName": "Matteo Rinaldi",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1050",
+      "fullName": "Edoardo Gatti",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1051",
+      "fullName": "Cristina Ferri",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1052",
+      "fullName": "Antonio Conti",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1053",
+      "fullName": "Aurora Pellegrini",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1054",
+      "fullName": "Luca Vitale",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1055",
+      "fullName": "Laura Mariani",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1056",
+      "fullName": "Antonio Giordano",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1057",
+      "fullName": "Federica Marini",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1058",
+      "fullName": "Ilaria Marini",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1059",
+      "fullName": "Marta Messina",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1060",
+      "fullName": "Beatrice Conte",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1061",
+      "fullName": "Anna Barone",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1062",
+      "fullName": "Maria Messina",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1063",
+      "fullName": "Greta Palmieri",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1064",
+      "fullName": "Michele Caputo",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1065",
+      "fullName": "Francesca Serra",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1066",
+      "fullName": "Sofia Marchetti",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1067",
+      "fullName": "Rebecca Silvestri",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1068",
+      "fullName": "Edoardo Rossetti",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1069",
+      "fullName": "Lorenzo Greco",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1070",
+      "fullName": "Federico Guerra",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1071",
+      "fullName": "Luigi Giuliani",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1072",
+      "fullName": "Vincenzo Carbone",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1073",
+      "fullName": "Alessandro Valentini",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1074",
+      "fullName": "Mattia Rossi",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1075",
+      "fullName": "Giacomo Rizzo",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1076",
+      "fullName": "Giulia Moretti",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1077",
+      "fullName": "Emanuele Palmieri",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1078",
+      "fullName": "Leonardo Villa",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1079",
+      "fullName": "Elena Lombardo",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1080",
+      "fullName": "Matteo Pellegrino",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1081",
+      "fullName": "Valerio Benedetti",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1082",
+      "fullName": "Maria Longo",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1083",
+      "fullName": "Gaia Cattaneo",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1084",
+      "fullName": "Federica Mazza",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1085",
+      "fullName": "Paolo Giuliani",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1086",
+      "fullName": "Anna Grasso",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1087",
+      "fullName": "Eleonora Guerra",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1088",
+      "fullName": "Salvatore D'Angelo",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1089",
+      "fullName": "Cristina Fontana",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1090",
+      "fullName": "Pietro Serra",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1091",
+      "fullName": "Francesca Conti",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1092",
+      "fullName": "Antonio Farina",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1093",
+      "fullName": "Ilaria Marini",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1094",
+      "fullName": "Giulia Romano",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1095",
+      "fullName": "Gaia Ferrari",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1096",
+      "fullName": "Antonio Ferrari",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1097",
+      "fullName": "Valerio Giordano",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1098",
+      "fullName": "Vincenzo Greco",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1099",
+      "fullName": "Claudia Mancini",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1100",
+      "fullName": "Silvia Marini",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1101",
+      "fullName": "Greta Carbone",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1102",
+      "fullName": "Stefano Bianco",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1103",
+      "fullName": "Carlo Cattaneo",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1104",
+      "fullName": "Salvatore Coppola",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1105",
+      "fullName": "Vittoria Rinaldi",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1106",
+      "fullName": "Giacomo Benedetti",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1107",
+      "fullName": "Silvia Farina",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1108",
+      "fullName": "Davide Cattaneo",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1109",
+      "fullName": "Pietro Conte",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1110",
+      "fullName": "Manuela Fabbri",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1111",
+      "fullName": "Lorenzo Esposito",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1112",
+      "fullName": "Elisa Bianchi",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1113",
+      "fullName": "Mattia Barbieri",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1114",
+      "fullName": "Giacomo Grasso",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1115",
+      "fullName": "Sofia Costa",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1116",
+      "fullName": "Giovanni Gentile",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1117",
+      "fullName": "Giuseppe Mazza",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1118",
+      "fullName": "Francesca Cattaneo",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1119",
+      "fullName": "Emanuele Fabbri",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1120",
+      "fullName": "Daniele Rossetti",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1121",
+      "fullName": "Luca Benedetti",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1122",
+      "fullName": "Simone Gallo",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1123",
+      "fullName": "Giorgia Marini",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1124",
+      "fullName": "Elisa Galli",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1125",
+      "fullName": "Diego De Luca",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1126",
+      "fullName": "Claudia Galli",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1127",
+      "fullName": "Luigi Ferrari",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1128",
+      "fullName": "Alessandro Longo",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1129",
+      "fullName": "Francesco Grassi",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1130",
+      "fullName": "Maria Farina",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1131",
+      "fullName": "Ludovica Amato",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1132",
+      "fullName": "Cristina Caputo",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1133",
+      "fullName": "Salvatore Ferrari",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1134",
+      "fullName": "Elisa Vitale",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1135",
+      "fullName": "Silvia Ferraro",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1136",
+      "fullName": "Emanuele De Angelis",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1137",
+      "fullName": "Claudia Greco",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1138",
+      "fullName": "Silvia Barone",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1139",
+      "fullName": "Cristina Grassi",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1140",
+      "fullName": "Monica Palmieri",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1141",
+      "fullName": "Daniele Esposito",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1142",
+      "fullName": "Rebecca Santoro",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1143",
+      "fullName": "Sara Barone",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1144",
+      "fullName": "Martina Galli",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1145",
+      "fullName": "Michela Costa",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1146",
+      "fullName": "Serena Gentile",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1147",
+      "fullName": "Tommaso De Angelis",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1148",
+      "fullName": "Francesco D'Angelo",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1149",
+      "fullName": "Michele Martinelli",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1150",
+      "fullName": "Roberto Leone",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1151",
+      "fullName": "Edoardo Farina",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1152",
+      "fullName": "Andrea Sala",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1153",
+      "fullName": "Manuela Sala",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1154",
+      "fullName": "Carlo Martino",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1155",
+      "fullName": "Serena Cattaneo",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1156",
+      "fullName": "Michele Rossetti",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1157",
+      "fullName": "Stefano Costa",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1158",
+      "fullName": "Martina Mazza",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1159",
+      "fullName": "Luca Palmieri",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1160",
+      "fullName": "Rebecca Messina",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1161",
+      "fullName": "Leonardo Messina",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1162",
+      "fullName": "Leonardo Serra",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1163",
+      "fullName": "Riccardo Martini",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1164",
+      "fullName": "Manuela Guerra",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1165",
+      "fullName": "Beatrice Lombardo",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1166",
+      "fullName": "Giuseppe Ricci",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1167",
+      "fullName": "Sofia Grassi",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1168",
+      "fullName": "Sofia Ferri",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1169",
+      "fullName": "Simone Gallo",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1170",
+      "fullName": "Beatrice Giuliani",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1171",
+      "fullName": "Michele Leone",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1172",
+      "fullName": "Martina Vitale",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1173",
+      "fullName": "Camilla Bianco",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1174",
+      "fullName": "Carlo Grasso",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1175",
+      "fullName": "Marco Ferri",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1176",
+      "fullName": "Federica Gallo",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1177",
+      "fullName": "Silvia Bianco",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1178",
+      "fullName": "Michele Fabbri",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1179",
+      "fullName": "Carlo Farina",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1180",
+      "fullName": "Maria Rizzo",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1181",
+      "fullName": "Claudio Rizzi",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1182",
+      "fullName": "Claudia Leone",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1183",
+      "fullName": "Silvia Conti",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1184",
+      "fullName": "Elisa Silvestri",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1185",
+      "fullName": "Alessia Bruno",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1186",
+      "fullName": "Aurora Barone",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1187",
+      "fullName": "Martina Valentini",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1188",
+      "fullName": "Giulia Pellegrini",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1189",
+      "fullName": "Riccardo Rinaldi",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1190",
+      "fullName": "Greta Mancini",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1191",
+      "fullName": "Simone Messina",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1192",
+      "fullName": "Gaia Lombardi",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 11
+      }
+    },
+    {
+      "id": "1193",
+      "fullName": "Michele Ricci",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 30,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1194",
+      "fullName": "Valentina Romano",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1195",
+      "fullName": "Alessia Conte",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1196",
+      "fullName": "Eleonora Longo",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1197",
+      "fullName": "Sofia Colombo",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1198",
+      "fullName": "Sofia Conti",
+      "primaryRole": "Manager",
+      "contracts": {
+        "hoursPerWeek": 24,
+        "hourlyRate": 22
+      }
+    },
+    {
+      "id": "1199",
+      "fullName": "Fabio Montanari",
+      "primaryRole": "Cashier",
+      "contracts": {
+        "hoursPerWeek": 20,
+        "hourlyRate": 13.5
+      }
+    },
+    {
+      "id": "1200",
+      "fullName": "Sara Ferri",
+      "primaryRole": "Stocker",
+      "contracts": {
+        "hoursPerWeek": 40,
+        "hourlyRate": 11
+      }
+    }
+  ],
+  "shifts": [
+    {
+      "id": "s_1001",
+      "start": "2025-12-31T09:00:00",
+      "end": "2025-12-31T17:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1002",
+      "start": "2026-01-03T07:00:00",
+      "end": "2026-01-03T13:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1003",
+      "start": "2026-01-03T05:00:00",
+      "end": "2026-01-03T13:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1004",
+      "start": "2025-12-28T06:00:00",
+      "end": "2025-12-28T12:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1005",
+      "start": "2025-12-29T10:00:00",
+      "end": "2025-12-29T16:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1006",
+      "start": "2026-01-04T11:00:00",
+      "end": "2026-01-04T15:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1007",
+      "start": "2025-12-29T11:00:00",
+      "end": "2025-12-29T17:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1008",
+      "start": "2026-01-02T11:00:00",
+      "end": "2026-01-02T19:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1009",
+      "start": "2026-01-05T15:00:00",
+      "end": "2026-01-05T23:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1010",
+      "start": "2025-12-26T12:00:00",
+      "end": "2025-12-26T16:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1011",
+      "start": "2025-12-30T09:00:00",
+      "end": "2025-12-30T15:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1012",
+      "start": "2026-01-04T05:00:00",
+      "end": "2026-01-04T13:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1013",
+      "start": "2025-12-31T12:00:00",
+      "end": "2025-12-31T20:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1014",
+      "start": "2026-01-02T07:00:00",
+      "end": "2026-01-02T13:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1015",
+      "start": "2026-01-02T13:00:00",
+      "end": "2026-01-02T17:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1016",
+      "start": "2026-01-03T14:00:00",
+      "end": "2026-01-03T22:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1017",
+      "start": "2026-01-05T08:00:00",
+      "end": "2026-01-05T12:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1018",
+      "start": "2026-01-02T13:00:00",
+      "end": "2026-01-02T19:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1019",
+      "start": "2026-01-02T12:00:00",
+      "end": "2026-01-02T18:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1020",
+      "start": "2026-01-02T13:00:00",
+      "end": "2026-01-02T19:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1021",
+      "start": "2026-01-04T07:00:00",
+      "end": "2026-01-04T13:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1022",
+      "start": "2026-01-02T13:00:00",
+      "end": "2026-01-02T19:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1023",
+      "start": "2025-12-29T10:00:00",
+      "end": "2025-12-29T16:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1024",
+      "start": "2026-01-02T07:00:00",
+      "end": "2026-01-02T11:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1025",
+      "start": "2025-12-28T05:00:00",
+      "end": "2025-12-28T11:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1026",
+      "start": "2025-12-24T06:00:00",
+      "end": "2025-12-24T12:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1027",
+      "start": "2026-01-06T12:00:00",
+      "end": "2026-01-06T16:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1028",
+      "start": "2025-12-31T13:00:00",
+      "end": "2025-12-31T21:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1029",
+      "start": "2025-12-31T09:00:00",
+      "end": "2025-12-31T13:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1030",
+      "start": "2025-12-26T15:00:00",
+      "end": "2025-12-26T21:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1031",
+      "start": "2025-12-26T06:00:00",
+      "end": "2025-12-26T10:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1032",
+      "start": "2026-01-01T07:00:00",
+      "end": "2026-01-01T13:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1033",
+      "start": "2026-01-01T15:00:00",
+      "end": "2026-01-01T21:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1034",
+      "start": "2025-12-27T07:00:00",
+      "end": "2025-12-27T15:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1035",
+      "start": "2025-12-29T10:00:00",
+      "end": "2025-12-29T16:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1036",
+      "start": "2025-12-29T14:00:00",
+      "end": "2025-12-29T18:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1037",
+      "start": "2025-12-25T10:00:00",
+      "end": "2025-12-25T18:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1038",
+      "start": "2025-12-23T11:00:00",
+      "end": "2025-12-23T17:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1039",
+      "start": "2026-01-03T07:00:00",
+      "end": "2026-01-03T11:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1040",
+      "start": "2025-12-27T14:00:00",
+      "end": "2025-12-27T20:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1041",
+      "start": "2026-01-06T06:00:00",
+      "end": "2026-01-06T14:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1042",
+      "start": "2025-12-28T14:00:00",
+      "end": "2025-12-28T18:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1043",
+      "start": "2026-01-03T14:00:00",
+      "end": "2026-01-03T22:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1044",
+      "start": "2025-12-26T13:00:00",
+      "end": "2025-12-26T21:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1045",
+      "start": "2026-01-03T12:00:00",
+      "end": "2026-01-03T20:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1046",
+      "start": "2025-12-28T09:00:00",
+      "end": "2025-12-28T17:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1047",
+      "start": "2026-01-06T12:00:00",
+      "end": "2026-01-06T20:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1048",
+      "start": "2025-12-24T13:00:00",
+      "end": "2025-12-24T21:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1049",
+      "start": "2025-12-29T06:00:00",
+      "end": "2025-12-29T10:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1050",
+      "start": "2026-01-05T11:00:00",
+      "end": "2026-01-05T15:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1051",
+      "start": "2025-12-26T08:00:00",
+      "end": "2025-12-26T12:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1052",
+      "start": "2025-12-28T07:00:00",
+      "end": "2025-12-28T11:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1053",
+      "start": "2026-01-06T14:00:00",
+      "end": "2026-01-06T18:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1054",
+      "start": "2025-12-25T08:00:00",
+      "end": "2025-12-25T16:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1055",
+      "start": "2025-12-24T08:00:00",
+      "end": "2025-12-24T16:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1056",
+      "start": "2025-12-27T14:00:00",
+      "end": "2025-12-27T22:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1057",
+      "start": "2026-01-02T05:00:00",
+      "end": "2026-01-02T09:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1058",
+      "start": "2026-01-05T06:00:00",
+      "end": "2026-01-05T10:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1059",
+      "start": "2026-01-02T13:00:00",
+      "end": "2026-01-02T17:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1060",
+      "start": "2026-01-03T12:00:00",
+      "end": "2026-01-03T16:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1061",
+      "start": "2026-01-06T05:00:00",
+      "end": "2026-01-06T13:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1062",
+      "start": "2025-12-24T13:00:00",
+      "end": "2025-12-24T21:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1063",
+      "start": "2025-12-28T11:00:00",
+      "end": "2025-12-28T17:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1064",
+      "start": "2025-12-28T12:00:00",
+      "end": "2025-12-28T16:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1065",
+      "start": "2025-12-26T07:00:00",
+      "end": "2025-12-26T13:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1066",
+      "start": "2026-01-02T06:00:00",
+      "end": "2026-01-02T14:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1067",
+      "start": "2026-01-05T06:00:00",
+      "end": "2026-01-05T14:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1068",
+      "start": "2025-12-28T09:00:00",
+      "end": "2025-12-28T15:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1069",
+      "start": "2026-01-06T08:00:00",
+      "end": "2026-01-06T14:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1070",
+      "start": "2025-12-28T12:00:00",
+      "end": "2025-12-28T16:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1071",
+      "start": "2026-01-05T05:00:00",
+      "end": "2026-01-05T13:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1072",
+      "start": "2025-12-28T08:00:00",
+      "end": "2025-12-28T12:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1073",
+      "start": "2025-12-28T11:00:00",
+      "end": "2025-12-28T19:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1074",
+      "start": "2026-01-02T07:00:00",
+      "end": "2026-01-02T13:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1075",
+      "start": "2026-01-04T12:00:00",
+      "end": "2026-01-04T16:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1076",
+      "start": "2025-12-29T12:00:00",
+      "end": "2025-12-29T20:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1077",
+      "start": "2026-01-03T15:00:00",
+      "end": "2026-01-03T23:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1078",
+      "start": "2025-12-26T05:00:00",
+      "end": "2025-12-26T09:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1079",
+      "start": "2026-01-01T08:00:00",
+      "end": "2026-01-01T16:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1080",
+      "start": "2026-01-01T12:00:00",
+      "end": "2026-01-01T18:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1081",
+      "start": "2025-12-30T11:00:00",
+      "end": "2025-12-30T15:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1082",
+      "start": "2025-12-23T08:00:00",
+      "end": "2025-12-23T14:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1083",
+      "start": "2025-12-27T11:00:00",
+      "end": "2025-12-27T15:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1084",
+      "start": "2026-01-05T12:00:00",
+      "end": "2026-01-05T16:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1085",
+      "start": "2025-12-28T13:00:00",
+      "end": "2025-12-28T21:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1086",
+      "start": "2026-01-03T06:00:00",
+      "end": "2026-01-03T10:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1087",
+      "start": "2026-01-04T08:00:00",
+      "end": "2026-01-04T16:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1088",
+      "start": "2025-12-29T15:00:00",
+      "end": "2025-12-29T23:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1089",
+      "start": "2026-01-05T07:00:00",
+      "end": "2026-01-05T15:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1090",
+      "start": "2025-12-25T12:00:00",
+      "end": "2025-12-25T20:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1091",
+      "start": "2026-01-03T14:00:00",
+      "end": "2026-01-03T20:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1092",
+      "start": "2026-01-01T10:00:00",
+      "end": "2026-01-01T16:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1093",
+      "start": "2025-12-23T10:00:00",
+      "end": "2025-12-23T18:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1094",
+      "start": "2026-01-02T15:00:00",
+      "end": "2026-01-02T23:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1095",
+      "start": "2026-01-06T08:00:00",
+      "end": "2026-01-06T16:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1096",
+      "start": "2025-12-23T08:00:00",
+      "end": "2025-12-23T16:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1097",
+      "start": "2025-12-30T12:00:00",
+      "end": "2025-12-30T16:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1098",
+      "start": "2025-12-31T12:00:00",
+      "end": "2025-12-31T20:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1099",
+      "start": "2026-01-06T12:00:00",
+      "end": "2026-01-06T16:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1100",
+      "start": "2025-12-30T09:00:00",
+      "end": "2025-12-30T17:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1101",
+      "start": "2025-12-29T15:00:00",
+      "end": "2025-12-29T19:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1102",
+      "start": "2025-12-28T06:00:00",
+      "end": "2025-12-28T10:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1103",
+      "start": "2025-12-26T15:00:00",
+      "end": "2025-12-26T21:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1104",
+      "start": "2026-01-02T07:00:00",
+      "end": "2026-01-02T15:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1105",
+      "start": "2025-12-31T10:00:00",
+      "end": "2025-12-31T18:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1106",
+      "start": "2026-01-05T09:00:00",
+      "end": "2026-01-05T15:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1107",
+      "start": "2025-12-27T09:00:00",
+      "end": "2025-12-27T17:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1108",
+      "start": "2026-01-01T07:00:00",
+      "end": "2026-01-01T11:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1109",
+      "start": "2026-01-04T15:00:00",
+      "end": "2026-01-04T23:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1110",
+      "start": "2026-01-02T06:00:00",
+      "end": "2026-01-02T10:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1111",
+      "start": "2025-12-27T05:00:00",
+      "end": "2025-12-27T13:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1112",
+      "start": "2026-01-03T06:00:00",
+      "end": "2026-01-03T12:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1113",
+      "start": "2026-01-05T12:00:00",
+      "end": "2026-01-05T18:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1114",
+      "start": "2026-01-06T06:00:00",
+      "end": "2026-01-06T14:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1115",
+      "start": "2025-12-23T12:00:00",
+      "end": "2025-12-23T20:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1116",
+      "start": "2025-12-29T07:00:00",
+      "end": "2025-12-29T15:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1117",
+      "start": "2026-01-01T14:00:00",
+      "end": "2026-01-01T18:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1118",
+      "start": "2026-01-04T12:00:00",
+      "end": "2026-01-04T20:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1119",
+      "start": "2026-01-06T15:00:00",
+      "end": "2026-01-06T19:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1120",
+      "start": "2025-12-31T08:00:00",
+      "end": "2025-12-31T14:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1121",
+      "start": "2026-01-03T09:00:00",
+      "end": "2026-01-03T13:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1122",
+      "start": "2025-12-30T05:00:00",
+      "end": "2025-12-30T11:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1123",
+      "start": "2026-01-03T05:00:00",
+      "end": "2026-01-03T09:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1124",
+      "start": "2025-12-30T07:00:00",
+      "end": "2025-12-30T15:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1125",
+      "start": "2026-01-05T09:00:00",
+      "end": "2026-01-05T13:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1126",
+      "start": "2025-12-28T13:00:00",
+      "end": "2025-12-28T19:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1127",
+      "start": "2025-12-26T14:00:00",
+      "end": "2025-12-26T22:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1128",
+      "start": "2025-12-30T09:00:00",
+      "end": "2025-12-30T17:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1129",
+      "start": "2025-12-30T12:00:00",
+      "end": "2025-12-30T20:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1130",
+      "start": "2026-01-01T05:00:00",
+      "end": "2026-01-01T11:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1131",
+      "start": "2025-12-31T05:00:00",
+      "end": "2025-12-31T11:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1132",
+      "start": "2025-12-27T15:00:00",
+      "end": "2025-12-27T19:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1133",
+      "start": "2026-01-03T08:00:00",
+      "end": "2026-01-03T14:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1134",
+      "start": "2025-12-26T13:00:00",
+      "end": "2025-12-26T17:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1135",
+      "start": "2025-12-25T05:00:00",
+      "end": "2025-12-25T13:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1136",
+      "start": "2026-01-01T09:00:00",
+      "end": "2026-01-01T13:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1137",
+      "start": "2025-12-31T09:00:00",
+      "end": "2025-12-31T13:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1138",
+      "start": "2026-01-02T11:00:00",
+      "end": "2026-01-02T19:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1139",
+      "start": "2025-12-25T13:00:00",
+      "end": "2025-12-25T17:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1140",
+      "start": "2025-12-24T15:00:00",
+      "end": "2025-12-24T19:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1141",
+      "start": "2026-01-04T05:00:00",
+      "end": "2026-01-04T13:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1142",
+      "start": "2026-01-02T08:00:00",
+      "end": "2026-01-02T16:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1143",
+      "start": "2025-12-27T08:00:00",
+      "end": "2025-12-27T12:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1144",
+      "start": "2026-01-02T14:00:00",
+      "end": "2026-01-02T18:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1145",
+      "start": "2026-01-02T06:00:00",
+      "end": "2026-01-02T14:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1146",
+      "start": "2025-12-23T05:00:00",
+      "end": "2025-12-23T09:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1147",
+      "start": "2026-01-01T12:00:00",
+      "end": "2026-01-01T16:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1148",
+      "start": "2025-12-27T09:00:00",
+      "end": "2025-12-27T13:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1149",
+      "start": "2026-01-02T08:00:00",
+      "end": "2026-01-02T16:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1150",
+      "start": "2025-12-30T11:00:00",
+      "end": "2025-12-30T19:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1151",
+      "start": "2025-12-31T14:00:00",
+      "end": "2025-12-31T22:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1152",
+      "start": "2026-01-06T08:00:00",
+      "end": "2026-01-06T14:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1153",
+      "start": "2026-01-04T06:00:00",
+      "end": "2026-01-04T12:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1154",
+      "start": "2025-12-30T10:00:00",
+      "end": "2025-12-30T18:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1155",
+      "start": "2025-12-23T07:00:00",
+      "end": "2025-12-23T11:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1156",
+      "start": "2025-12-31T10:00:00",
+      "end": "2025-12-31T14:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1157",
+      "start": "2025-12-27T15:00:00",
+      "end": "2025-12-27T21:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1158",
+      "start": "2026-01-01T11:00:00",
+      "end": "2026-01-01T19:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1159",
+      "start": "2025-12-23T10:00:00",
+      "end": "2025-12-23T16:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1160",
+      "start": "2025-12-25T15:00:00",
+      "end": "2025-12-25T23:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1161",
+      "start": "2026-01-05T12:00:00",
+      "end": "2026-01-05T18:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1162",
+      "start": "2025-12-31T09:00:00",
+      "end": "2025-12-31T13:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1163",
+      "start": "2026-01-05T15:00:00",
+      "end": "2026-01-05T21:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1164",
+      "start": "2025-12-27T13:00:00",
+      "end": "2025-12-27T21:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1165",
+      "start": "2026-01-06T09:00:00",
+      "end": "2026-01-06T17:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1166",
+      "start": "2025-12-28T11:00:00",
+      "end": "2025-12-28T19:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1167",
+      "start": "2025-12-31T09:00:00",
+      "end": "2025-12-31T17:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1168",
+      "start": "2025-12-26T11:00:00",
+      "end": "2025-12-26T15:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1169",
+      "start": "2026-01-05T14:00:00",
+      "end": "2026-01-05T20:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1170",
+      "start": "2026-01-06T12:00:00",
+      "end": "2026-01-06T20:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1171",
+      "start": "2026-01-04T10:00:00",
+      "end": "2026-01-04T18:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1172",
+      "start": "2026-01-01T09:00:00",
+      "end": "2026-01-01T17:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1173",
+      "start": "2026-01-06T05:00:00",
+      "end": "2026-01-06T09:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1174",
+      "start": "2026-01-03T06:00:00",
+      "end": "2026-01-03T14:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1175",
+      "start": "2026-01-04T14:00:00",
+      "end": "2026-01-04T20:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1176",
+      "start": "2025-12-25T13:00:00",
+      "end": "2025-12-25T21:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1177",
+      "start": "2025-12-31T12:00:00",
+      "end": "2025-12-31T18:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1178",
+      "start": "2026-01-01T10:00:00",
+      "end": "2026-01-01T18:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1179",
+      "start": "2025-12-23T10:00:00",
+      "end": "2025-12-23T16:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1180",
+      "start": "2025-12-29T13:00:00",
+      "end": "2025-12-29T21:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1181",
+      "start": "2026-01-02T13:00:00",
+      "end": "2026-01-02T19:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1182",
+      "start": "2026-01-06T10:00:00",
+      "end": "2026-01-06T16:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1183",
+      "start": "2026-01-04T06:00:00",
+      "end": "2026-01-04T14:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1184",
+      "start": "2025-12-30T12:00:00",
+      "end": "2025-12-30T18:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1185",
+      "start": "2026-01-01T07:00:00",
+      "end": "2026-01-01T15:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1186",
+      "start": "2026-01-01T11:00:00",
+      "end": "2026-01-01T17:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1187",
+      "start": "2025-12-30T06:00:00",
+      "end": "2025-12-30T10:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1188",
+      "start": "2025-12-25T06:00:00",
+      "end": "2025-12-25T12:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1189",
+      "start": "2025-12-23T11:00:00",
+      "end": "2025-12-23T19:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1190",
+      "start": "2026-01-03T14:00:00",
+      "end": "2026-01-03T18:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1191",
+      "start": "2025-12-26T07:00:00",
+      "end": "2025-12-26T11:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1192",
+      "start": "2025-12-24T10:00:00",
+      "end": "2025-12-24T16:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1193",
+      "start": "2026-01-04T13:00:00",
+      "end": "2026-01-04T17:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1194",
+      "start": "2025-12-25T05:00:00",
+      "end": "2025-12-25T11:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1195",
+      "start": "2025-12-25T05:00:00",
+      "end": "2025-12-25T11:00:00",
+      "roleRequired": "Cashier"
+    },
+    {
+      "id": "s_1196",
+      "start": "2026-01-01T14:00:00",
+      "end": "2026-01-01T20:00:00",
+      "roleRequired": "Manager"
+    },
+    {
+      "id": "s_1197",
+      "start": "2025-12-28T09:00:00",
+      "end": "2025-12-28T15:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1198",
+      "start": "2025-12-29T07:00:00",
+      "end": "2025-12-29T11:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1199",
+      "start": "2025-12-30T10:00:00",
+      "end": "2025-12-30T18:00:00",
+      "roleRequired": "Stocker"
+    },
+    {
+      "id": "s_1200",
+      "start": "2025-12-30T12:00:00",
+      "end": "2025-12-30T18:00:00",
+      "roleRequired": "Cashier"
+    }
+  ]
+}
